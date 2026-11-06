@@ -1,0 +1,40 @@
+{
+  "repository": "https://github.com/dotnet/samples",
+  "commit": "ab42c8a4251cb90787aa5d3c94b78d28d85bc46b",
+  "sample": "core/getting-started/unit-testing-using-dotnet-test",
+  "target": "Fixture.csproj",
+  "acquiredUtc": "2026-11-06T13:43:59.9863333+00:00",
+  "sourceFiles": [
+    {
+      "length": 489,
+      "sha256": "e49cfe098cf43f110d64b2e22f4d5c37dce3767108042544ae62b14b93ae3e42",
+      "upstreamPath": "core/getting-started/unit-testing-using-dotnet-test/PrimeService/PrimeService.cs",
+      "localName": "PrimeService.cs.txt"
+    },
+    {
+      "length": 1310,
+      "sha256": "b4c16848ba84a2f792cb3029d4c83e02f8eb31992905a5d19d7af67500b1d424",
+      "upstreamPath": "core/getting-started/unit-testing-using-dotnet-test/PrimeService.Tests/PrimeService_IsPrimeShould.cs",
+      "localName": "PrimeService_IsPrimeShould.cs.txt"
+    },
+    {
+      "length": 506,
+      "sha256": "d93d8802f7a895ce2ff153644790fae120dd11167c5b171828792589c0f7b732",
+      "upstreamPath": "core/getting-started/unit-testing-using-dotnet-test/PrimeService.Tests/PrimeService.Tests.csproj",
+      "localName": "upstream-tests.csproj.txt"
+    },
+    {
+      "length": 1090,
+      "sha256": "91f7258203fd43ba6d6f7f72b644eaedee9e3430f035c053beb6f34052f045e2",
+      "upstreamPath": "LICENSE-CODE",
+      "localName": "LICENSE-CODE"
+    }
+  ],
+  "adaptation": [
+    "Preserve upstream implementation and 11 tests byte-for-byte in the passing source.",
+    "Flatten the two source files into one explicitly selected net10.0 test project; no ProjectReference or upstream build imports.",
+    "Use the already approved cached SDK/test-package versions and source-bound NuGet lock graph.",
+    "Fault control changes candidate < 2 to candidate < 3 in the original implementation; it must fail only the prime-2 case."
+  ],
+  "cloudExecutionAuthorized": false
+}
